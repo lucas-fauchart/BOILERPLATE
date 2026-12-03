@@ -37,10 +37,10 @@ const infoAgence = {
 //Composant
 export default function AProposPage() {
     return(
-        <div className="w-full min-h-[calc(100vh-64px)] bg-background">
+        <div className="w-full min-h-[calc(100vh-64px)] bg-background ">
 
             {/* Présentation */}
-            <section className="py-14 md:py-20 px-4 border-b bg-gradient-to-b from-background to-muted/20">
+            <section className="py-14 md:py-20 px-4 border-b bg-muted/10">
                 <div className="container mx-auto max-w-4xl text-center space-y-6">
                     <motion.div initial={{ opacity: 0, y: -10 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.4 }}>
                         <span className="text-xs font-bold uppercase tracking-wider text-primary bg-primary/10 px-3 py-1 rounded-full">
@@ -85,7 +85,7 @@ export default function AProposPage() {
             </section>
 
             {/* Les valeurs */}
-            <section className="py-16 md:py-20 px-4 sm:px-6  bg-muted/10">
+            <section className="py-16 md:py-20 px-4 sm:px-6 bg-muted/10">
                 <div className="container mx-auto max-w-5xl">
                     <div className="text-center max-w-2xl mx-auto mb-16 space-y-3">
                         {/* Titre */}
