@@ -56,9 +56,19 @@ const configurationPiedPage = {
     ],
 
     textesLegaux: {
-        mentionsLegales: "Ce site est édité par la société DevWeb. Capital social de 1000€. Siège social : 12 Rue du Code, 75000 Paris. Directeur de la publication : Jean Dupont. Hébergé par Vercel Inc., 440 N Barranca Ave #4133, Covina (Californie), CA 91723, Etats-Unis (USA).",
+        mentionsLegales: `Nature du site : Ce site vitrine est un projet de démonstration réalisé pour l'agence de développemnt de site web fictif DevWeb. L'établissement présenté n'existe pas.
 
-        confidentialite: "Nous collectons vos données uniquement via le formulaire de contact pour répondre à vos demandes. Vos données ne sont jamais vendues ni partagées à des tiers. Vous disposez d'un droit d'accès et de suppression sur simple demande par email.",
+        Éditeur : Projet personnel réalisé à des fins de démonstration. Conformément à l'article 6-III-2 de la loi n° 2004-575 du 21 juin 2004, l'identité complète de l'éditeur a été communiquée à l'hébergeur.
+
+        Hébergement : Vercel Inc., 440 N Barranca Ave #4133, Covina, CA 91723, États-Unis (Site web : https://vercel.com).
+
+        Coordonnées fictives : Les numéros de téléphone et adresses e-mail affichés sur ce site sont utilisés uniquement à titre d'exemple. Merci de ne pas appeler ces numéros et de ne pas envoyer de courriers électroniques à ces adresses.
+
+        Crédits visuels : Certaines photographies et illustrations culinaires présentes sur ce site ont été générées à l'aide d'outils d'intelligence artificielle (IA) à des fins d'illustration.`,
+
+        confidentialite: `Aucune donnée personnelle réelle n'est collectée, exploitée à des fins commerciales ni transmise à des tiers sur ce site.
+
+        Ce site étant un projet de démonstration, les informations saisies dans les formulaires de réservation ou de contact servent uniquement à simuler le fonctionnement de l'interface.`,
     },
 };
 

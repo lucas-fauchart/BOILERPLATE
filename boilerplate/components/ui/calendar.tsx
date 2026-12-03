@@ -8,6 +8,13 @@ import {
   type DayButton,
   type Locale,
 } from "react-day-picker"
+import {
+  Select,
+  SelectContent,
+  SelectItem,
+  SelectTrigger,
+  SelectValue,
+} from "@/components/ui/select"
 
 import { Button, buttonVariants } from "@/components/ui/button"
 import { ChevronLeftIcon, ChevronRightIcon, ChevronDownIcon } from "lucide-react"
@@ -171,6 +178,35 @@ function Calendar({
                 {children}
               </div>
             </td>
+          )
+        },
+        Dropdown: ({ value, onChange, options }) => {
+          const selected = options?.find((o) => o.value === value)
+
+          const handleChange = (newValue: string) => {
+            onChange?.({
+              target: { value: newValue },
+            } as React.ChangeEvent<HTMLSelectElement>)
+          }
+
+          return (
+            <Select value={value?.toString()} onValueChange={handleChange}>
+              <SelectTrigger className="relative z-10 h-9 w-auto gap-1 px-3 py-0 bg-card text-base md:text-sm rounded-full border border-transparent shadow-none hover:bg-card hover:text-foreground focus:bg-card focus-visible:bg-card data-[state=open]:bg-card data-[state=open]:border-ring data-[state=open]:ring-[3px] data-[state=open]:ring-ring/30 focus-visible:border-ring focus-visible:ring-[3px] focus-visible:ring-ring/50">
+                <SelectValue>{selected?.label}</SelectValue>
+              </SelectTrigger>
+              <SelectContent position="popper" sideOffset={2} className="max-h-60 rounded-xl bg-background p-2">
+                {options?.map((option) => (
+                  <SelectItem
+                    key={option.value}
+                    value={option.value.toString()}
+                    disabled={option.disabled}
+                    className="cursor-pointer disabled:opacity-40 text-base md:text-sm"
+                  >
+                    {option.label}
+                  </SelectItem>
+                ))}
+              </SelectContent>
+            </Select>
           )
         },
         ...components,
